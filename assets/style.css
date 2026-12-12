@@ -23,6 +23,8 @@ body{
   word-break:keep-all;overflow-wrap:anywhere;
 }
 img{max-width:100%;height:auto}
+html[lang="ja"] body{word-break:normal;line-break:strict}
+html[lang="en"] body{word-break:normal}
 a{color:var(--brand);text-decoration:none;border-bottom:1px solid rgba(18,59,77,.22)}
 a:hover{border-bottom-color:var(--brand)}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
