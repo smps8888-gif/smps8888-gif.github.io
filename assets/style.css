@@ -177,6 +177,7 @@ html[lang="ar"] body{
   line-height:1.95;word-break:normal;
 }
 html[dir="rtl"] th,html[dir="rtl"] td{text-align:right}
+html[dir="rtl"] caption{text-align:right}
 html[dir="rtl"] ul,html[dir="rtl"] ol{padding-left:0;padding-right:1.3em}
 html[dir="rtl"] .toc ol{padding-left:0;padding-right:1.2em}
 html[dir="rtl"] .summary{border-left:0;border-right:4px solid var(--accent)}
@@ -184,7 +185,10 @@ html[dir="rtl"] .faq summary{padding:16px 18px 16px 46px}
 html[dir="rtl"] .faq summary::after{right:auto;left:18px}
 html[dir="rtl"] .step-list li{padding:0 44px 0 0}
 html[dir="rtl"] .step-list li::before{left:auto;right:0}
-html[dir="rtl"] .crumbs,html[dir="rtl"] .hero .eyebrow,html[dir="rtl"] .page-head .eyebrow{letter-spacing:0}
+html[dir="rtl"] .brand{margin-right:0;margin-left:auto}
+html[dir="rtl"] a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
+html[dir="rtl"] .crumbs,html[dir="rtl"] .hero .eyebrow,html[dir="rtl"] .page-head .eyebrow,
+html[dir="rtl"] .sec-head .eyebrow,html[dir="rtl"] .toc p,html[dir="rtl"] .summary h2{letter-spacing:normal}
 
 @media print{
   .site-header,.site-footer,.btn,.lang-switch{display:none}
