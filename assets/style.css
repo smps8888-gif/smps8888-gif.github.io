@@ -171,6 +171,21 @@ tbody th{font-weight:700;color:var(--ink);background:#fcfdfd;white-space:nowrap}
   .summary{padding:18px 18px}
 }
 
+/* ---------- RTL (Arabic articles) ---------- */
+html[lang="ar"] body{
+  font-family:"Noto Naskh Arabic","Noto Sans Arabic","Geeza Pro","Segoe UI",Tahoma,system-ui,sans-serif;
+  line-height:1.95;word-break:normal;
+}
+html[dir="rtl"] th,html[dir="rtl"] td{text-align:right}
+html[dir="rtl"] ul,html[dir="rtl"] ol{padding-left:0;padding-right:1.3em}
+html[dir="rtl"] .toc ol{padding-left:0;padding-right:1.2em}
+html[dir="rtl"] .summary{border-left:0;border-right:4px solid var(--accent)}
+html[dir="rtl"] .faq summary{padding:16px 18px 16px 46px}
+html[dir="rtl"] .faq summary::after{right:auto;left:18px}
+html[dir="rtl"] .step-list li{padding:0 44px 0 0}
+html[dir="rtl"] .step-list li::before{left:auto;right:0}
+html[dir="rtl"] .crumbs,html[dir="rtl"] .hero .eyebrow,html[dir="rtl"] .page-head .eyebrow{letter-spacing:0}
+
 @media print{
   .site-header,.site-footer,.btn,.lang-switch{display:none}
   body{font-size:11pt}
