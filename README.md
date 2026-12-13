@@ -25,7 +25,7 @@ ko/  en/  ja/  (th/ mn/ vi/ id/ ar/ ...)   언어별 글
 2. `<head>`에 `title`, `meta name="description"`, `link rel="canonical"`, OG 태그(`og:type=article`)를 넣는다.
 3. 본문 구조: **핵심 요약(.summary) → 목차(.toc) → 질문형 `<h2>` 소제목 → 비교 표(.table-wrap) → FAQ(.faq details) → 병원 안내(.clinic-box) → 면책(.disclaimer)**.
 4. JSON-LD `@graph`: `MedicalWebPage`(datePublished/dateModified, about=SurgicalProcedure, author=Organization) + `FAQPage` + `BreadcrumbList`. 본문 FAQ 문구와 JSON-LD 답변을 동일하게 유지한다.
-5. 상단 헤더·푸터는 기존 글에서 복사하되 링크는 `/#...`(홈 섹션)으로 건다. 언어 코드는 `<html lang="ko|en|ja|th|mn|vi|id|ar|ms|zh|ru">`.
+5. 상단 헤더·푸터는 기존 글에서 복사하되 링크는 `/#...`(홈 섹션)으로 건다. 언어 코드는 `<html lang="ko|en|ja|th|mn|vi|id|ar|ms|zh|ru">`. 아랍어처럼 오른쪽에서 왼쪽으로 읽는 언어는 `<html lang="ar" dir="rtl">`로 쓰면 `assets/style.css`의 `html[dir="rtl"]` 규칙이 표·목록·FAQ 아이콘의 좌우를 맞춘다(전화번호는 자동으로 LTR 처리).
 6. 발행 후 `index.html`의 `#articles` 목록(맨 위가 최신)과 `sitemap.xml`에 URL을 추가한다.
 
 ## 의료광고법 준수
